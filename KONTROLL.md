@@ -9,6 +9,9 @@
 
 ## Järeldused
 
-1. Milliseid vigu suudab meie CI tuvastada? CI suudab tuvastada süntaksivigu, kompileerimisvigu ja neid vigu, mille jaoks on loodud automaatsed testid.
-2. Milliseid vigu meie CI veel ei tuvasta? CI ei pruugi tuvastada kõiki loogikavigu ega olukordi, mida testidega pole kontrollitud. Samuti ei pruugi see märgata kõiki programmi kasutamisel tekkivaid probleeme.
-3. Miks on vaja üksusteste? Üksusteste on vaja selleks, et kontrollida programmi väiksemaid osi eraldi ja veenduda, et need töötavad õigesti. Need aitavad vigu varakult leida ning muudavad programmi parandamise ja arendamise lihtsamaks.
+1. Milliseid vigu suudab meie CI tuvastada?
+CI suudab tuvastada süntaksivigu, kompileerimisvigu ja neid vigu, mille jaoks on loodud automaatsed testid.
+2. Milliseid vigu meie CI veel ei tuvasta?
+CI ei pruugi tuvastada kõiki loogikavigu ega olukordi, mida testidega pole kontrollitud. Samuti ei pruugi see märgata kõiki programmi kasutamisel tekkivaid probleeme.
+3. Miks on vaja üksusteste?
+Üksusteste on vaja selleks, et kontrollida programmi väiksemaid osi eraldi ja veenduda, et need töötavad õigesti. Need aitavad vigu varakult leida ning muudavad programmi parandamise ja arendamise lihtsamaks.
