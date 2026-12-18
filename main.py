@@ -1,5 +1,6 @@
 def main():
-    print("Welcome to the Geometry Game!")
+    print("Geometry Game is running!")
+    print(10 / 0)
 
 if __name__ == "__main__":
     main()
